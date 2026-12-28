@@ -1,0 +1,85 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PhotoSlot from '../components/PhotoSlot.astro';
+---
+
+<BaseLayout
+  title="Meet Jake"
+  description="Jake Jove grew up in Carrollton, Texas, and studies law at Georgetown in Washington, DC."
+>
+  <div class="bio">
+    <h1>Meet Jake</h1>
+    <aside class="facts" aria-label="Facts">
+      <ul>
+        <li>Texan</li>
+        <li>Georgetown Law, J.D. expected May 2028</li>
+        <li>
+          Japanese&nbsp;(fluent), Korean&nbsp;(intermediate), Spanish and Chinese&nbsp;(beginner)
+        </li>
+      </ul>
+    </aside>
+    <article>
+      <section>
+        <h2>Roots</h2>
+        <p>
+          I grew up in Carrollton, Texas, and went to college in Utah. At 19 I went to Japan for
+          two years, and I came home speaking Japanese. Back in Utah, the picture of the world I’d
+          been raised with stopped holding together, and I spent years working out what I thought
+          instead. I finished a degree in information systems in 2018. That June, I went back to
+          Japan to work as a QA engineer at Indeed in Tokyo.
+        </p>
+      </section>
+      <section>
+        <h2>A nonprofit, a motorcycle, New York</h2>
+        <p>
+          In 2020 I left Indeed and started building ModularHistory, a nonprofit for civic
+          education: a web platform for exploring contested issues through balanced,
+          research-based sources. In December 2021 I closed it, because I couldn’t see how to make
+          it sustainable or make a real difference. Then I decided to move to New York. I rode my
+          motorcycle east from Utah, camping in state parks along the way.
+        </p>
+        <p>
+          In Missouri I was setting up camp by a pond when a man who had been catching catfish
+          invited me to spend the night at his trailer, where a couple of his friends had come
+          over. His life looked nothing like mine, and we were fascinated by each other. I
+          realized how vast the United States is, and what a difference a person’s surroundings
+          make to how a life takes shape.
+        </p>
+        <PhotoSlot variant="scene" label="Motorcycle on a dirt road at a Kansas state park" />
+        <p>
+          In New York I spent a few years working as a server in restaurants, doing freelance
+          development, and, later, writing content that evaluated AI-generated text for accuracy
+          and coherence.
+        </p>
+      </section>
+      <section>
+        <h2>Why law, and Georgetown</h2>
+        <p>
+          I went to law school to work on social healing, because the law is what binds us, and
+          the law is what has to change for society to heal. A lot of what matters lives in the
+          complex terrain between what is true and what is right, and law is where people have to
+          work that out together.
+        </p>
+        <p>
+          I study law at Georgetown in Washington, DC, and this year I help teach first-year legal
+          writing.
+        </p>
+      </section>
+      <section>
+        <h2>Now</h2>
+        <p>
+          The Hill has been on my mind since I arrived at Georgetown, for the plain reason that it
+          is close. I’m drawn to a kind of politics that is authentic and committed to principle,
+          and that puts love, cooperation, humility, and integrity ahead of scoring points.
+        </p>
+        <p>
+          I’m not interested in judging or blaming; the work is identifying problems and
+          solutions. I think in terms of systems and power structures, because it’s not about good
+          people and bad people; it’s about human nature, the nature of institutions, and the
+          nature of power. The question I keep coming back to is how to build something together
+          around the values and principles that really unite us.
+        </p>
+      </section>
+    </article>
+  </div>
+</BaseLayout>

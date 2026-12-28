@@ -1,0 +1,18 @@
+---
+interface Props {
+  tradition: string;
+  text: string;
+}
+
+const { tradition, text } = Astro.props;
+---
+
+<figure class="saying">
+  <p class="tradition">{tradition}</p>
+  <blockquote>
+    <p>“{text}”</p>
+  </blockquote>
+  <figcaption>
+    <slot name="source" />
+  </figcaption>
+</figure>

@@ -1,18 +1,18 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import PhotoSlot from '../components/PhotoSlot.astro';
 ---
 
-<BaseLayout>
-  <div class="intro">
-    <div>
-      <h1>Jacob Jove</h1>
-      <p>
-        I'm a second-year student at Georgetown University Law Center and a former software
-        engineer. I'm building <a href="https://lychnos.ai">Lychnos</a>, software that opens law and
-        government to the people they govern.
+<BaseLayout description="A Texan studying law in Washington, DC.">
+  <div class="hero">
+    <PhotoSlot variant="portrait" label="Headshot" />
+    <div class="hero-copy">
+      <h1>Jake Jove</h1>
+      <p class="dek">A Texan studying law in Washington,&nbsp;DC.</p>
+      <p class="paths">
+        <a href="/about">Meet Jake</a>
+        <a href="/ideas">Ideas</a>
       </p>
-      <p>Before law school: Indeed in Tokyo, a consultancy, and a nonprofit for civic dialogue.</p>
     </div>
-    <img src="/assets/portrait.jpeg" alt="Jacob Jove" width="480" height="620" />
   </div>
 </BaseLayout>
