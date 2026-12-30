@@ -1,4 +1,4 @@
-/* PROVISIONAL (agent draft): warm editorial register. Serif reading column, quiet facts rail. */
+/* PROVISIONAL (agent draft): warm editorial register. Serif reading column. */
 
 :root {
   --paper: #f3efe6;
@@ -263,6 +263,8 @@ hr {
 }
 
 .plate-mat {
+  width: 9.5rem;
+  aspect-ratio: 4 / 5;
   background:
     linear-gradient(var(--mat-ink), var(--mat-ink)) 0.85rem 0.85rem / 1.05rem 1px no-repeat,
     linear-gradient(var(--mat-ink), var(--mat-ink)) 0.85rem 0.85rem / 1px 1.05rem no-repeat,
@@ -280,11 +282,6 @@ hr {
       no-repeat,
     var(--mat);
   box-shadow: inset 0 0 0 1px var(--rule);
-}
-
-.plate-mat {
-  width: 9.5rem;
-  aspect-ratio: 4 / 5;
 }
 
 .plate figcaption,
