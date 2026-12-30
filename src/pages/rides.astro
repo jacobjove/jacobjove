@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Photo from '../components/Photo.astro';
+---
+
+<BaseLayout
+  title="Two long rides"
+  description="I've ridden a motorcycle to New York twice: from Utah in April 2022, and from Texas in August 2023."
+>
+  <article class="rides">
+    <h1>Two long rides</h1>
+    <p>
+      I've ridden a motorcycle to New York twice: from Utah in April 2022, and from Texas in
+      August 2023. I camped along the way.
+    </p>
+
+    <section>
+      <h2>From Utah</h2>
+      <Photo
+        src="/images/rides/IMG_9022.jpg"
+        width={1200}
+        height={900}
+        caption="Red rock in Colorado."
+        eager
+      />
+      <p>
+        Higher up in Colorado it was still cold enough for ice, and I hit a patch of it in a
+        tunnel. The back tire slowly slid out, and then I was sliding on my butt, watching the
+        bike spin and throw sparks. The brake lever snapped in half. I rode on, squeezing what was
+        left of it with one finger.
+      </p>
+      <Photo
+        src="/images/rides/IMG_9061.jpg"
+        width={1600}
+        height={1200}
+        caption="Mushroom Rock State Park, Kansas, named for its sandstone boulders balanced on narrow stone stems."
+      />
+      <Photo
+        src="/images/rides/IMG_9047.jpg"
+        width={1600}
+        height={1200}
+        caption="Sunset at my campsite, with wind turbines on the horizon. The wind in Kansas blew at more than 30 miles an hour, and I had to lean into it to go straight."
+      />
+      <Photo
+        src="/images/rides/IMG_9071.jpg"
+        width={1600}
+        height={1200}
+        caption="A country church in Missouri."
+      />
+      <p>
+        I was setting up camp by a pond in Missouri when a man who'd been fishing there invited me
+        to spend the night at his place, where he had a couple of friends over. We ate the catfish
+        he'd caught, and he told me about his dog and about the woman he called "the one that got
+        away."
+      </p>
+      <Photo
+        src="/images/rides/IMG_9117.jpg"
+        width={1600}
+        height={1200}
+        caption="The Ohio River at Cincinnati, from under an old suspension bridge."
+      />
+      <Photo
+        src="/images/rides/IMG_9128.jpg"
+        width={1600}
+        height={1200}
+        caption="The New York skyline, at the end of the first ride."
+      />
+    </section>
+
+    <section>
+      <h2>From Texas</h2>
+      <Photo
+        src="/images/rides/IMG_0690.jpg"
+        width={1600}
+        height={1200}
+        caption="White sand and tall pines at my campsite in the Florida panhandle."
+      />
+      <Photo
+        src="/images/rides/IMG_0695.jpg"
+        width={1200}
+        height={1600}
+        caption="The moon over the water in the panhandle."
+      />
+      <Photo
+        src="/images/rides/IMG_0716.jpg"
+        width={1600}
+        height={1200}
+        caption="A roadside peach stand in Georgia."
+      />
+      <Photo
+        src="/images/rides/IMG_0743.jpg"
+        width={1600}
+        height={1200}
+        caption="On the ferry to the Outer Banks of North Carolina."
+      />
+      <Photo
+        src="/images/rides/IMG_0761.jpg"
+        width={1600}
+        height={1200}
+        caption="The road between the dunes on the Outer Banks."
+      />
+    </section>
+  </article>
+</BaseLayout>

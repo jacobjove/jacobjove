@@ -3,9 +3,9 @@ const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
 const current = (href: string) => path === href;
 
 const links = [
-  { href: '/', label: 'Home' },
   { href: '/about', label: 'Meet Jake' },
-  { href: '/ideas', label: 'Ideas' },
+  { href: '/ideas', label: 'Four ideas' },
+  { href: '/rides', label: 'Two long rides' },
 ];
 ---
 

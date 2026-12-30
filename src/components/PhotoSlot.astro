@@ -1,13 +1,12 @@
 ---
 interface Props {
   label: string;
-  variant: 'portrait' | 'scene';
 }
 
-const { label, variant } = Astro.props;
+const { label } = Astro.props;
 ---
 
-<figure class:list={['plate', `plate-${variant}`]}>
+<figure class="plate">
   <div class="plate-mat" aria-hidden="true"></div>
   <figcaption>{label}</figcaption>
 </figure>
