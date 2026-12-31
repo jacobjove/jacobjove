@@ -227,6 +227,13 @@ hr {
   margin: 0.75rem 0 0;
   font-size: 1.25rem;
   line-height: 1.4;
+  text-wrap: balance;
+}
+
+@media (max-width: 21.25em) {
+  .dek {
+    font-size: 1.2rem;
+  }
 }
 
 .paths {
