@@ -2,7 +2,7 @@
 
 Personal site for Jake Jove. Static [Astro](https://astro.build) site.
 
-- `/` home, `/about` Meet Jake, `/ideas` Ideas, `/rides` Motorcycle rides.
+- `/` home, `/about` Meet Jake, `/principles` Principles, `/rides` Motorcycle rides.
 - `src/content/essays/*.md`: essays (`title`, `description`, `date`, optional `draft: true`). A
   published essay is served at `/writing/<slug>/`. Drafts show only in `pnpm dev`.
 
