@@ -1,0 +1,16 @@
+---
+interface Props {
+  text: string;
+}
+
+const { text } = Astro.props;
+---
+
+<figure class="saying">
+  <blockquote>
+    <p>"{text}"</p>
+  </blockquote>
+  <figcaption>
+    <slot name="source" />
+  </figcaption>
+</figure>

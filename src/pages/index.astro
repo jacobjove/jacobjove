@@ -3,16 +3,21 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout>
-  <div class="intro">
-    <div>
-      <h1>Jacob Jove</h1>
-      <p>
-        I'm a second-year student at Georgetown University Law Center and a former software
-        engineer. I'm building <a href="https://lychnos.ai">Lychnos</a>, software that opens law and
-        government to the people they govern.
+  <div class="hero">
+    <img
+      src="/images/headshot.png"
+      alt="Jake Jove"
+      width="920"
+      height="1150"
+      class="hero-portrait"
+    />
+    <div class="hero-copy">
+      <h1>Jake Jove</h1>
+      <p class="dek">Georgetown Law student focused on political&nbsp;reform, the&nbsp;First&nbsp;Amendment, and AI.</p>
+      <p class="paths">
+        <a href="/about">Meet Jake</a>
+        <a href="/principles">Principles</a>
       </p>
-      <p>Before law school: Indeed in Tokyo, a consultancy, and a nonprofit for civic dialogue.</p>
     </div>
-    <img src="/assets/portrait.jpeg" alt="Jacob Jove" width="480" height="620" />
   </div>
 </BaseLayout>

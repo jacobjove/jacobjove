@@ -5,8 +5,8 @@ import { getEssays } from '../lib/essays';
 export async function GET(context: APIContext) {
   const essays = await getEssays();
   return rss({
-    title: 'Jacob Jove',
-    description: 'Essays by Jacob Jove.',
+    title: 'Jake Jove',
+    description: 'Essays by Jake Jove.',
     site: context.site!,
     items: essays.map((essay) => ({
       title: essay.data.title,

@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Quote from '../components/Quote.astro';
+---
+
+<BaseLayout title="Principles">
+  <article class="ideas">
+    <h1>Principles</h1>
+
+    <section class="idea">
+      <h2>1. Power has to be checked</h2>
+      <p>
+        Power can corrupt anyone, including people I agree with, so nobody should hold it
+        unchecked. That's as true of great wealth as it is of public office.
+      </p>
+      <Quote text="…the line separating good and evil passes not through states, nor between classes, nor between political parties either—but right through every human heart—and through all human hearts.">
+        <span slot="source">
+          Aleksandr Solzhenitsyn, <cite>The Gulag Archipelago</cite>, Part IV, ch. 1, trans.
+          Thomas P. Whitney
+        </span>
+      </Quote>
+      <Quote text="Power tends to corrupt and absolute power corrupts absolutely.">
+        <span slot="source">Lord Acton, letter to Bishop Mandell Creighton, April 5, 1887</span>
+      </Quote>
+      <Quote text="…it is necessary that by the very disposition of things power should be a check to power.">
+        <span slot="source">
+          Montesquieu, <cite>The Spirit of Laws</cite>, Book XI, ch. 4, trans. Thomas Nugent (1758
+          ed.)
+        </span>
+      </Quote>
+      <Quote text="Ownership has been separated from control; and this separation has removed many of the checks which formerly operated to curb the misuse of wealth and power.">
+        <span slot="source">
+          Justice Louis D. Brandeis, on large corporations, dissenting in{' '}
+          <cite>Louis K. Liggett Co. v. Lee</cite>, 288 U.S. 517, 565 (1933)
+        </span>
+      </Quote>
+    </section>
+
+    <section class="idea">
+      <h2>2. Fix the rules</h2>
+      <p>
+        When things keep going wrong no matter who's in charge, it's time to look at the rules.
+        Even good rules depend on people who follow them when it would be easier not to.
+      </p>
+      <Quote text="If men were angels, no government would be necessary.">
+        <span slot="source">
+          James Madison, <cite>Federalist No. 51</cite>
+        </span>
+      </Quote>
+      <Quote text="Man's capacity for justice makes democracy possible; but man's inclination to injustice makes democracy necessary.">
+        <span slot="source">
+          Reinhold Niebuhr, <cite>The Children of Light and the Children of Darkness</cite>{' '}
+          (1944), Foreword to the First Edition
+        </span>
+      </Quote>
+      <Quote text="Virtue alone is not sufficient for the exercise of government; laws alone cannot carry themselves into practice.">
+        <span slot="source">
+          A saying quoted in <cite>Mencius</cite>, Book 4, Part 1, trans. James Legge
+        </span>
+      </Quote>
+    </section>
+
+    <section class="idea">
+      <h2>3. Relationships before arguments</h2>
+      <p>
+        People have to feel safe to change their minds, and someone who feels attacked doesn't.
+        The same argument that fails with a stranger can work with a friend.
+      </p>
+      <Quote text="A soft answer turns away wrath, but a harsh word stirs up anger.">
+        <span slot="source">Proverbs 15:1, ESV</span>
+      </Quote>
+      <Quote text="Hatred is never appeased by hatred in this world. By non-hatred alone is hatred appeased. This is a law eternal.">
+        <span slot="source">The Dhammapada, verse 5, trans. Acharya Buddharakkhita</span>
+      </Quote>
+      <Quote text="If you would win a man to your cause, first convince him that you are his sincere friend.">
+        <span slot="source">
+          Abraham Lincoln, address to the Washington Temperance Society, Springfield, Illinois,
+          February 22, 1842
+        </span>
+      </Quote>
+    </section>
+
+    <section class="idea">
+      <h2>4. Test everything</h2>
+      <p>
+        Multiple things can be true at once. When two people disagree, each of them may be right
+        about something, and the way to find out is to check. In 2020 I left a job in Tokyo to
+        build ModularHistory, a nonprofit website where anyone could check a claim about history
+        or politics against the original sources. I ran it for a year and a half, then closed it
+        because it wasn't reaching people and I couldn't sustain it.
+      </p>
+      <Quote text="…test everything; hold fast what is good.">
+        <span slot="source">1 Thessalonians 5:21, ESV</span>
+      </Quote>
+      <Quote text="People who only see one side of things / Engage in quarrels and disputes.">
+        <span slot="source">
+          Udāna 6.4 (the blind men and the elephant), trans. John D. Ireland
+        </span>
+      </Quote>
+      <Quote text="The first principle is that you must not fool yourself—and you are the easiest person to fool.">
+        <span slot="source">
+          Richard P. Feynman, "Cargo Cult Science," Caltech commencement address, 1974
+        </span>
+      </Quote>
+    </section>
+  </article>
+</BaseLayout>

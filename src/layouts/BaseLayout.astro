@@ -16,13 +16,12 @@ interface Props {
 
 const {
   title,
-  description = 'Jacob Jove: law student at Georgetown, former engineer, building Lychnos.',
+  description = 'Georgetown Law student focused on political reform, the First Amendment, and AI.',
   noindex = false,
 } = Astro.props;
-const pageTitle = title ? `${title} · Jacob Jove` : 'Jacob Jove';
+const pageTitle = title ? `${title} · Jake Jove` : 'Jake Jove';
 const hasEssays = (await getEssays()).length > 0;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const portrait = new URL('/assets/portrait.jpeg', Astro.site);
 ---
 
 <!doctype html>
@@ -38,14 +37,18 @@ const portrait = new URL('/assets/portrait.jpeg', Astro.site);
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
-    <meta property="og:image" content={portrait} />
     <meta name="twitter:card" content="summary" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    {hasEssays && <link rel="alternate" type="application/rss+xml" title="Jacob Jove" href="/rss.xml" />}
+    {hasEssays && (
+      <link rel="alternate" type="application/rss+xml" title="Jake Jove" href="/rss.xml" />
+    )}
   </head>
   <body>
-    <Header hasEssays={hasEssays} />
-    <main>
+    <a class="skip" href="#content">
+      Skip to content
+    </a>
+    <Header />
+    <main id="content">
       <slot />
     </main>
     <Footer />
