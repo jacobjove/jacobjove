@@ -1,11 +1,16 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PhotoSlot from '../components/PhotoSlot.astro';
 ---
 
 <BaseLayout>
   <div class="hero">
-    <PhotoSlot label="Headshot" />
+    <img
+      src="/images/headshot.png"
+      alt="Jake Jove"
+      width="920"
+      height="1150"
+      class="hero-portrait"
+    />
     <div class="hero-copy">
       <h1>Jake Jove</h1>
       <p class="dek">Politics should reward people who are fair to their opponents.</p>

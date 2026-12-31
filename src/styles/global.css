@@ -5,8 +5,6 @@
   --ink: #1c1915;
   --muted: #5c564c;
   --rule: #ddd4c4;
-  --mat: #d9cdb6;
-  --mat-ink: #8a7b64;
   --accent: #1e3f66;
   --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
   --font-sans: 'Public Sans', system-ui, sans-serif;
@@ -27,8 +25,6 @@
     --ink: #ece6dc;
     --muted: #c1b6a6;
     --rule: #3a342c;
-    --mat: #2c2822;
-    --mat-ink: #c4b49a;
     --accent: #e4cda8;
   }
 }
@@ -215,6 +211,12 @@ hr {
   align-items: start;
 }
 
+.hero-portrait {
+  display: block;
+  width: 9.5rem;
+  aspect-ratio: 4 / 5;
+}
+
 .hero h1 {
   font-size: clamp(2.6rem, 5vw, 3.5rem);
   line-height: 1.02;
@@ -244,9 +246,13 @@ hr {
 
 @media (min-width: 40em) {
   .hero {
-    grid-template-columns: 14.5rem minmax(0, var(--measure));
+    grid-template-columns: 230px minmax(0, var(--measure));
     column-gap: 2.75rem;
     align-items: center;
+  }
+
+  .hero-portrait {
+    width: 230px;
   }
 
   .hero-copy {
@@ -254,49 +260,12 @@ hr {
   }
 }
 
-/* Photo plates */
-
-.plate {
-  width: max-content;
-  max-width: 100%;
-  margin: 0;
-}
-
-.plate-mat {
-  width: 9.5rem;
-  aspect-ratio: 4 / 5;
-  background:
-    linear-gradient(var(--mat-ink), var(--mat-ink)) 0.85rem 0.85rem / 1.05rem 1px no-repeat,
-    linear-gradient(var(--mat-ink), var(--mat-ink)) 0.85rem 0.85rem / 1px 1.05rem no-repeat,
-    linear-gradient(var(--mat-ink), var(--mat-ink)) right 0.85rem top 0.85rem / 1.05rem 1px
-      no-repeat,
-    linear-gradient(var(--mat-ink), var(--mat-ink)) right 0.85rem top 0.85rem / 1px 1.05rem
-      no-repeat,
-    linear-gradient(var(--mat-ink), var(--mat-ink)) left 0.85rem bottom 0.85rem / 1.05rem 1px
-      no-repeat,
-    linear-gradient(var(--mat-ink), var(--mat-ink)) left 0.85rem bottom 0.85rem / 1px 1.05rem
-      no-repeat,
-    linear-gradient(var(--mat-ink), var(--mat-ink)) right 0.85rem bottom 0.85rem / 1.05rem 1px
-      no-repeat,
-    linear-gradient(var(--mat-ink), var(--mat-ink)) right 0.85rem bottom 0.85rem / 1px 1.05rem
-      no-repeat,
-    var(--mat);
-  box-shadow: inset 0 0 0 1px var(--rule);
-}
-
-.plate figcaption,
 .photo figcaption {
   margin-top: 0.55rem;
   font-family: var(--font-sans);
   font-size: 0.85rem;
   line-height: 1.4;
   color: var(--muted);
-}
-
-@media (min-width: 40em) {
-  .plate-mat {
-    width: 14.5rem;
-  }
 }
 
 /* Reading pages */
