@@ -38,6 +38,10 @@ html {
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
   margin: 0;
   font-size: 1.125rem;
   line-height: 1.55;
@@ -52,6 +56,7 @@ body > *:not(.skip) {
 }
 
 main {
+  flex: 1;
   padding-block: 2.5rem 4.5rem;
 }
 
@@ -290,6 +295,24 @@ hr {
 }
 
 /* Two long rides */
+
+.rides-link {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.rides-link a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+}
+
+.rides-link .meta {
+  margin: 0;
+}
 
 .rides h2 {
   margin: 2.5rem 0 1.25rem;
